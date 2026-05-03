@@ -20,6 +20,10 @@
   --footer-bg:  #111111;
 }
 
+[data-theme="dark"] .research-fig svg {
+  filter: brightness(1.8);
+}
+
 [data-theme="dark"] .pub-abbr {
   background: #1a5a8a;
 }
@@ -148,11 +152,15 @@ a:hover { color: var(--theme); text-decoration: underline; }
 
 /* ── Section heading (Selected Publications / Publications title) ── */
 .section-heading {
-  color: var(--theme);
+  color: var(--text);
   font-size: 1.5rem;
-  font-weight: 500;
+  font-weight: 400;
   margin: -2rem 0 0;
 }
+
+/* ── Research interests figure ── */
+.research-fig { margin-top: 2rem; }
+.research-fig svg { width: 100%; max-width: 320px; height: auto; display: block; margin: 0 auto; }
 
 /* ── Publications page title ── */
 .page-heading {
