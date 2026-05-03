@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelvin Mo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overused+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@fontsource/monaspace-neon@5.2.6/index.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <div class="navbar-links">
+        <a href="index.html" class="active">About</a>
+        <a href="publications.html">Publications</a>
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
+          <svg class="icon-sun"  xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="header-section">
+    <div class="container">
+      <h1>Kelvin Mo</h1>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="profile">
+      <div class="profile-text">
+        <p>
+          I am a PhD student in the <a href="https://bbsphd.hms.harvard.edu/" target="_blank">Biological and Biomedical Sciences (BBS)</a> program at
+          Harvard Medical School, co-advised by <a href="https://sunlab.mit.edu/" target="_blank">Eric Sun</a> and <a href="https://gladyshevlab.bwh.harvard.edu/" target="_blank">Vadim Gladyshev</a>.
+        </p>
+        <p>
+          My research interests are in AI for aging and cancer. I'm interested in developing AI-driven frameworks
+          that integrate omics data to decode how aging shapes the immune niches
+          for actionable targets and aging-informed therapeutics.
+        </p>
+        <p>
+          Previously, I was a researcher at Stanford University co-advised by <a href="https://www.zinagoodlab.com/" target="_blank">Zinaida Good</a> and
+          <a href="https://med.stanford.edu/mackalllab/" target="_blank">Crystal Mackall</a>. I have worked as a research intern at Genentech and Novartis,
+          a data science intern at Intel, and an undergrad researcher at UC San Diego. I completed
+          my bachelor's in molecular biology and data science at UC Berkeley in 2023.
+        </p>
+
+      </div>
+      <div class="profile-img">
+        <img src="AI-headshot.png" alt="Kelvin Mo">
+        <div class="social-links">
+          <a href="mailto:kelvinmo@g.harvard.edu">email</a>
+          <a href="https://scholar.google.com/citations?user=zlZ0Kp0AAAAJ&hl=en&authuser=2" target="_blank">scholar</a>
+          <a href="https://github.com/kelvinmo0513" target="_blank">github</a>
+          <a href="https://x.com/Kelvin_Mo25" target="_blank">twitter</a>
+          <a href="https://www.linkedin.com/in/kelvin-mo" target="_blank">linkedin</a>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-heading">Selected Publications</h2>
+
+    <div class="publications">
+      <ol class="bibliography">
+
+        <li>
+          <div class="pub-entry">
+            <div class="pub-body">
+              <div class="pub-abbr">Blood</div>
+              <div class="pub-title">CCL8/CCL13-Producing Tumor-Associated Macrophages Linked to Poor Outcomes After CAR T Cell Therapy for LBCL</div>
+              <div class="pub-authors"><span class="me">Kelvin C. Mo</span>, Christine Y. Yeh, Mark P. Hamilton, Jay Spiegel, Moksha Desai, Zachary Ehlinger, Warren D. Reynolds, Eric Yang, Michael G. Ozawa, Yiyun Chen, Snehit Prabhu, Matthew J. Frank, Lori Muffly, Gursharan K. Claire, Sushma Bharadwaj, Saurabh Dahiya, Katherine A. Kong, Elena Sotillo, Bita Sahaf, Sylvia Plevritis, David B. Miklos, Crystal L. Mackall, Zinaida Good</div>
+              <div class="pub-venue"><em>Blood</em>, Nov 2024</div>
+              <div class="pub-links">
+                <a class="btn" href="https://www.sciencedirect.com/science/article/pii/S000649712403115X" target="_blank">HTML</a>
+                <a class="btn" onclick="toggle('bib-mo2024ccl8')">Bib</a>
+              </div>
+              <div class="pub-bib" id="bib-mo2024ccl8">
+                <pre>@article{mo2024ccl8,
+  title   = {{CCL8/CCL13}-Producing Tumor-Associated Macrophages Linked to Poor Outcomes After {CAR} {T} Cell Therapy for {LBCL}},
+  author  = {Mo, Kelvin C and Yeh, Christine Y and Hamilton, Mark P and Spiegel, Jay and Desai, Moksha and Ehlinger, Zachary and Reynolds, Warren D and Yang, Eric and Ozawa, Michael G and Chen, Yiyun and Prabhu, Snehit and Frank, Matthew J and Muffly, Lori and Claire, Gursharan K and Bharadwaj, Sushma and Dahiya, Saurabh and Kong, Katherine A and Sotillo, Elena and Sahaf, Bita and Plevritis, Sylvia and Miklos, David B and Mackall, Crystal L and Good, Zinaida},
+  journal = {Blood},
+  month   = {11},
+  year    = {2024}
+}</pre>
+              </div>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Kelvin Mo &nbsp;&middot;&nbsp; Last updated May 2026
+    </div>
+  </footer>
+
+  <script>
+    function toggle(id) {
+      document.getElementById(id).classList.toggle('open');
+    }
+    (function () {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var current = document.documentElement.getAttribute('data-theme');
+        var next = current === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      });
+    })();
+  </script>
+
+</body>
+</html>
