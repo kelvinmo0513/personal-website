@@ -20,12 +20,16 @@
   --footer-bg:  #111111;
 }
 
-[data-theme="dark"] .research-fig svg {
-  filter: brightness(1.8);
+[data-theme="dark"] .research-fig circle {
+  fill: rgba(77,168,218,0.12);
+  stroke: #4da8da;
+}
+[data-theme="dark"] .research-fig text {
+  fill: #4da8da;
 }
 
 [data-theme="dark"] .pub-abbr {
-  background: #1a5a8a;
+  background: #1a6fa0;
 }
 
 /* ── Reset ── */
