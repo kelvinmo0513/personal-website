@@ -147,6 +147,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 .hero { padding: 4rem 0 0; }
 
 .hero h1 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-size: clamp(2.2rem, 5vw, 2.9rem);
   font-weight: 500;
   letter-spacing: -0.025em;
