@@ -164,6 +164,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 .profile-text p + p { margin-top: 1rem; }
 
 .profile-side { display: flex; flex-direction: column; gap: 1.4rem; }
+/* Center the links in the space between the portrait and the next section
+   (aside stretches down through the profile padding + section-head margin) */
+.profile-side .links { margin: auto 0; }
+@media (min-width: 681px) {
+  .profile-side { margin-bottom: -4.5rem; }
+}
 
 .portrait {
   position: relative;
@@ -210,6 +216,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 
 .interest-chain {
   display: flex;
+  justify-content: center;
   list-style: none;
   padding-left: 14px;
 }
