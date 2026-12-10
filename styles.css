@@ -312,6 +312,14 @@ ol.bibliography { list-style: none; }
   color: var(--faint);
 }
 
+.pub-illus {
+  width: 100%;
+  max-width: 128px;
+  margin-top: 0.9rem;
+  color: var(--accent);
+}
+.pub-illus svg { display: block; width: 100%; height: auto; overflow: visible; }
+
 .pub-title {
   font-size: 1.02rem;
   font-weight: 500;
@@ -400,7 +408,8 @@ footer {
   .interest-chain li { width: 70px; height: 70px; margin-left: -10px; font-size: 0.74rem; }
   .interest-chain { padding-left: 10px; }
   .pub { grid-template-columns: 1fr; }
-  .pub-meta { flex-direction: row; align-items: center; gap: 0.6rem; }
+  .pub-meta { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 0.6rem; }
+  .pub-illus { order: 1; max-width: 96px; margin-top: 0; }
       .navbar-links { gap: 1.1rem; }
   .section-head h2 { font-size: 1.2rem; }
 }

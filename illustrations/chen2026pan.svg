@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="ROC curve beside three types of blood cells">
+  <path d="M14 12 V76 H78"/>
+  <path d="M14 76 C18 36 34 22 78 16 L78 76 Z" fill="currentColor" fill-opacity="0.1" stroke="none"/>
+  <path d="M14 76 L78 16" stroke-dasharray="2 3" stroke-opacity=".45"/>
+  <path d="M14 76 C18 36 34 22 78 16" stroke-width="1.6"/>
+  <circle cx="99" cy="22" r="9" fill="currentColor" fill-opacity="0.1"/>
+  <path d="M95 22 C95 17 103 17 103 21 C103 24 99 23 98 26 C96 27 95 25 95 22 Z" fill="currentColor" fill-opacity=".35"/>
+  <circle cx="99" cy="46" r="9" fill="currentColor" fill-opacity="0.1"/>
+  <circle cx="96" cy="44" r="2.2" fill="currentColor" fill-opacity="0.45" stroke="none"/>
+  <circle cx="101" cy="43" r="2.2" fill="currentColor" fill-opacity="0.45" stroke="none"/>
+  <circle cx="99" cy="49" r="2.2" fill="currentColor" fill-opacity="0.45" stroke="none"/>
+  <circle cx="99" cy="70" r="9" fill="currentColor" fill-opacity="0.1"/>
+  <circle cx="99" cy="70" r="5.5" fill="currentColor" fill-opacity=".35"/>
+</svg>

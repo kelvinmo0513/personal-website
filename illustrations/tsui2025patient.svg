@@ -1,0 +1,24 @@
+<svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Gene regulatory network informing a bag of cells and a patient-level prediction">
+  <path d="M28 32 L14 18" stroke-opacity=".55"/>
+  <path d="M28 32 L34 12" stroke-opacity=".55"/>
+  <path d="M28 32 L48 26" stroke-opacity=".55"/>
+  <path d="M28 32 L12 44" stroke-opacity=".55"/>
+  <path d="M28 32 L42 46" stroke-opacity=".55"/>
+  <path d="M34 12 L48 26" stroke-opacity=".55"/>
+  <circle cx="14" cy="18" r="3" fill="currentColor" fill-opacity="0.15"/>
+  <circle cx="34" cy="12" r="3" fill="currentColor" fill-opacity="0.15"/>
+  <circle cx="28" cy="32" r="4.2" fill="currentColor" fill-opacity="1"/>
+  <circle cx="48" cy="26" r="3" fill="currentColor" fill-opacity="0.15"/>
+  <circle cx="12" cy="44" r="3" fill="currentColor" fill-opacity="0.15"/>
+  <circle cx="42" cy="46" r="3" fill="currentColor" fill-opacity="0.15"/>
+  <circle cx="58" cy="66" r="13" fill="currentColor" fill-opacity="0.1" stroke-dasharray="3 2.5"/>
+  <circle cx="53" cy="62" r="2" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <circle cx="60" cy="60" r="2" fill="currentColor" fill-opacity="0.9" stroke="none"/>
+  <circle cx="64" cy="67" r="2" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <circle cx="55" cy="70" r="2" fill="currentColor" fill-opacity="0.5" stroke="none"/>
+  <circle cx="61" cy="72" r="2" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+  <path d="M38 52 Q44 58 46 62" stroke-dasharray="1.5 2.5"/>
+  <path d="M73 62 L82 56 M80.4 59.1 L82 56 L78.5 56.3"/>
+  <circle cx="97" cy="30" r="8" fill="currentColor" fill-opacity="0.1"/>
+  <path d="M83 64 Q83 44 97 44 Q111 44 111 64 Z" fill="currentColor" fill-opacity=".1"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="T cell receptor bound to peptide-MHC under opposing force">
+  <path d="M8 16 Q34 10 60 16 T112 16"/>
+  <path d="M8 21 Q34 15 60 21 T112 21" stroke-opacity=".5"/>
+  <path d="M8 69 Q34 75 60 69 T112 69" stroke-opacity=".5"/>
+  <path d="M8 74 Q34 80 60 74 T112 74"/>
+  <path d="M56 21 V31 M64 21 V31"/>
+  <rect x="50" y="31" width="9" height="12" rx="4.5" fill="currentColor" fill-opacity="0.1"/>
+  <rect x="61" y="31" width="9" height="12" rx="4.5" fill="currentColor" fill-opacity="0.1"/>
+  <path d="M60 69 V58"/>
+  <path d="M48 58 Q48 49 54 49 L66 49 Q72 49 72 58 Z" fill="currentColor" fill-opacity="0.1"/>
+  <ellipse cx="60" cy="49" rx="5" ry="2.2" fill="currentColor" stroke="none"/>
+  <path d="M57 43.5 L60 46 L63 43.5" stroke-width="1.8"/>
+  <path d="M32 40 L32 28 M33.7 31.1 L32 28 L30.3 31.1"/>
+  <path d="M32 50 L32 62 M30.3 58.9 L32 62 L33.7 58.9"/>
+  <path d="M88 40 L88 28 M89.7 31.1 L88 28 L86.3 31.1"/>
+  <path d="M88 50 L88 62 M86.3 58.9 L88 62 L89.7 58.9"/>
+</svg>

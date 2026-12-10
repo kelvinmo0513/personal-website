@@ -1,0 +1,14 @@
+<svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="CAR T cell with anti-CAR antibodies bound to its receptors">
+  <circle cx="40" cy="46" r="20" fill="currentColor" fill-opacity="0.1"/>
+  <circle cx="36" cy="49" r="7" fill="currentColor" fill-opacity=".2" stroke="none"/>
+  <path d="M54.1 31.9 L60.5 25.5"/>
+  <circle cx="62.6" cy="23.4" r="3" fill="currentColor" fill-opacity=".35"/>
+  <g transform="translate(69.0 17.0) rotate(-135) scale(1.15)"><path d="M0 7 V0 M0 0 L-4 -5 M0 0 L4 -5" stroke-width="1.4"/></g>
+  <path d="M60.0 46.0 L69.0 46.0"/>
+  <circle cx="72.0" cy="46.0" r="3" fill="currentColor" fill-opacity=".35"/>
+  <g transform="translate(81.0 46.0) rotate(-90) scale(1.15)"><path d="M0 7 V0 M0 0 L-4 -5 M0 0 L4 -5" stroke-width="1.4"/></g>
+  <path d="M54.1 60.1 L60.5 66.5"/>
+  <circle cx="62.6" cy="68.6" r="3" fill="currentColor" fill-opacity=".35"/>
+  <g transform="translate(100 20) rotate(0)" stroke-opacity=".55"><path d="M0 7 V0 M0 0 L-4 -5 M0 0 L4 -5"/></g>
+  <g transform="translate(106 66) rotate(25)" stroke-opacity=".55"><path d="M0 7 V0 M0 0 L-4 -5 M0 0 L4 -5"/></g>
+</svg>

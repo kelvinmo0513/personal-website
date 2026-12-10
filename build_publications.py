@@ -23,6 +23,8 @@ from pathlib import Path
 ME_BIBTEX = "Mo, Kelvin C"
 # BibTeX keys of the papers to feature in the index.html Selected Publications section
 INDEX_PUB_KEYS = ["mo2024ccl8"]
+# Per-publication illustrations: illustrations/<bibtex key>.svg, inlined under the venue tag
+ILLUSTRATIONS_DIR = Path(__file__).parent / "illustrations"
 # Display name (how it appears in HTML)
 ME_DISPLAY = "Kelvin C. Mo"
 
@@ -218,10 +220,16 @@ def render_pub_html(entry):
 
     bib_raw = html.escape(_render_bibtex(entry), quote=False)
 
+    illus_path = ILLUSTRATIONS_DIR / f"{entry['_key']}.svg"
+    illus_html = (
+        f'\n            <div class="pub-illus">{illus_path.read_text().strip()}</div>'
+        if illus_path.exists() else ""
+    )
+
     return f"""\
         <li class="pub">
           <div class="pub-meta">
-            <span class="venue">{journal}</span>
+            <span class="venue">{journal}</span>{illus_html}
           </div>
           <div class="pub-body">
             <h3 class="pub-title">{title_html}</h3>
