@@ -391,6 +391,7 @@ ol.bibliography { list-style: none; }
   padding: 0.95rem 0;
   border-bottom: 1px solid var(--rule);
 }
+.news li p { font-size: 0.9rem; }
 .news-date {
   justify-self: start;
   font-size: 0.78rem;
