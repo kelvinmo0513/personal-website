@@ -23,17 +23,11 @@
   });
 })();
 
-// Publication toggles: BibTeX and full author lists
+// Publication BibTeX toggle
 document.addEventListener('click', function (e) {
-  var btn = e.target.closest('[data-toggle]');
+  var btn = e.target.closest('[data-toggle="bib"]');
   if (!btn) return;
   var pub = btn.closest('.pub');
-  if (btn.dataset.toggle === 'bib') {
-    var open = pub.querySelector('.pub-bib').classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
-  } else if (btn.dataset.toggle === 'authors') {
-    var shown = pub.classList.toggle('authors-open');
-    btn.setAttribute('aria-expanded', shown);
-    btn.textContent = shown ? 'fewer authors' : btn.dataset.label;
-  }
+  var open = pub.querySelector('.pub-bib').classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
 });

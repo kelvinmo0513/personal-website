@@ -77,16 +77,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
   padding: 0 1.5rem;
 }
 
-/* Small uppercase mono label used throughout */
-.label {
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  font-weight: 400;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
 /* ── Navbar ── */
 .navbar {
   position: sticky;
@@ -157,23 +147,12 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 /* ── Hero ── */
 .hero { padding: 4rem 0 0; }
 
-.hero .label { display: block; margin-bottom: 0.9rem; }
-
 .hero h1 {
   font-size: clamp(2.2rem, 5vw, 2.9rem);
   font-weight: 500;
   letter-spacing: -0.025em;
   line-height: 1.05;
 }
-
-.hero .tagline {
-  margin-top: 0.8rem;
-  font-size: 1.12rem;
-  color: var(--muted);
-  max-width: 34rem;
-  line-height: 1.5;
-}
-.hero .tagline em { font-style: normal; color: var(--accent); }
 
 /* ── Profile ── */
 .profile {
@@ -230,7 +209,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 
 /* ── Research interests: chain of overlapping circles ── */
 .interests { margin-top: 2.4rem; }
-.interests .label { display: block; margin-bottom: 0.9rem; }
 
 .interest-chain {
   display: flex;
@@ -285,45 +263,13 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 
 /* ── Publications page header ── */
 .page-head { padding: 4rem 0 0; }
+.page-head + ol.bibliography { margin-top: 2rem; border-top: 1px solid var(--ink); }
+
 .page-head h1 {
   font-size: clamp(2rem, 4.5vw, 2.5rem);
   font-weight: 500;
   letter-spacing: -0.025em;
   line-height: 1.1;
-}
-.page-head p { margin-top: 0.6rem; color: var(--muted); }
-
-.legend {
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  margin-top: 1rem;
-  font-family: var(--mono);
-  font-size: 0.75rem;
-  color: var(--muted);
-}
-.legend .me-dot {
-  width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
-}
-
-/* ── Year group ── */
-.year-group {
-  display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
-  gap: 0 1.5rem;
-  border-top: 1px solid var(--rule);
-  padding-top: 0.2rem;
-}
-.year-group:first-of-type { margin-top: 2.5rem; border-top-color: var(--ink); }
-.year-group > h2 {
-  position: sticky;
-  top: 72px;
-  align-self: start;
-  padding-top: 1.55rem;
-  font-family: var(--mono);
-  font-size: 1rem;
-  font-weight: 400;
-  color: var(--faint);
 }
 
 /* ── Publication list ── */
@@ -336,8 +282,6 @@ ol.bibliography { list-style: none; }
   padding: 1.6rem 0;
   border-bottom: 1px solid var(--rule);
 }
-.year-group .pub { grid-template-columns: 1fr; }
-.year-group .pub:last-child { border-bottom: none; }
 
 .pub-meta {
   display: flex;
@@ -346,7 +290,6 @@ ol.bibliography { list-style: none; }
   align-items: flex-start;
   padding-top: 0.2rem;
 }
-.year-group .pub-meta { flex-direction: row; align-items: center; gap: 0.6rem; padding-top: 0; }
 
 .venue {
   font-family: var(--mono);
@@ -358,11 +301,10 @@ ol.bibliography { list-style: none; }
   color: var(--accent);
   border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
 }
-.pub.first .venue { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 
-.pub-date {
-  font-family: var(--mono);
-  font-size: 0.72rem;
+.pub-venue {
+  margin-top: 0.1rem;
+  font-size: 0.88rem;
   color: var(--faint);
 }
 
@@ -387,9 +329,6 @@ ol.bibliography { list-style: none; }
   background: linear-gradient(transparent 62%, var(--accent-soft) 62%);
   box-shadow: inset 0 -1px 0 var(--accent-line);
 }
-.pub-authors .full { display: none; }
-.pub.authors-open .pub-authors .full { display: inline; }
-.pub.authors-open .pub-authors .short { display: none; }
 
 .pub-actions {
   display: flex;
@@ -440,6 +379,7 @@ footer {
 .footer-inner {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
   padding: 1.4rem 1.5rem 2rem;
@@ -460,9 +400,7 @@ footer {
   .interest-chain { padding-left: 10px; }
   .pub { grid-template-columns: 1fr; }
   .pub-meta { flex-direction: row; align-items: center; gap: 0.6rem; }
-  .year-group { grid-template-columns: 1fr; }
-  .year-group > h2 { position: static; padding-top: 1.2rem; }
-  .navbar-links { gap: 1.1rem; }
+      .navbar-links { gap: 1.1rem; }
   .section-head h2 { font-size: 1.2rem; }
 }
 

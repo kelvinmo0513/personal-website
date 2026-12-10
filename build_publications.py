@@ -17,7 +17,6 @@ To also fetch any new papers from Google Scholar (requires scholarly):
 import re
 import html
 import argparse
-from itertools import groupby
 from pathlib import Path
 
 # BibTeX "Last, First M" form of the site owner
@@ -26,9 +25,6 @@ ME_BIBTEX = "Mo, Kelvin C"
 INDEX_PUB_KEYS = ["mo2024ccl8"]
 # Display name (how it appears in HTML)
 ME_DISPLAY = "Kelvin C. Mo"
-# Author lists longer than this collapse (keeping the first AUTHOR_HEAD, me, and the last)
-AUTHOR_COLLAPSE_AT = 8
-AUTHOR_HEAD = 3
 
 MONTHS = {
     "1": "Jan", "2": "Feb", "3": "Mar", "4": "Apr",
@@ -171,36 +167,6 @@ def format_authors(author_str):
     return display
 
 
-def render_authors(names):
-    """
-    Render the author line. Long lists collapse to the first few authors,
-    the site owner (with neighbours elided), and the last author; a button
-    expands the full list.
-    """
-    if len(names) <= AUTHOR_COLLAPSE_AT:
-        return ", ".join(names)
-
-    me = next((i for i, n in enumerate(names) if 'class="me"' in n), None)
-    keep = set(range(AUTHOR_HEAD)) | {len(names) - 1}
-    if me is not None:
-        keep.add(me)
-
-    short, prev = [], -1
-    for i in sorted(keep):
-        if i > prev + 1:
-            short.append("&hellip;")
-        short.append(names[i])
-        prev = i
-    hidden = len(names) - len(keep)
-    label = f"+{hidden} authors"
-    return (
-        f'<span class="short">{", ".join(short)}</span>'
-        f'<span class="full">{", ".join(names)}</span> '
-        f'<button class="chip" data-toggle="authors" data-label="{label}" '
-        f'aria-expanded="false">{label}</button>'
-    )
-
-
 # ---------------------------------------------------------------------------
 # HTML rendering
 # ---------------------------------------------------------------------------
@@ -233,37 +199,36 @@ def render_pub_html(entry):
     """Render a single <li> publication entry."""
     title = _clean_title(entry.get("title", ""))
     names = format_authors(entry.get("author", ""))
-    authors_html = render_authors(names)
-    first = 'class="me"' in names[0] if names else False
+    authors_html = ", ".join(names)
 
     journal = entry.get("journal") or entry.get("booktitle", "")
     year = entry.get("year", "")
     month = MONTHS.get(entry.get("month", ""), "")
     date = f"{month} {year}".strip() if month else year
+    venue_html = f"<em>{journal}</em>, {date}" if date else f"<em>{journal}</em>"
 
     url = entry.get("url", "")
     title_html = (
         f'<a href="{url}" target="_blank" rel="noopener">{title}</a>' if url else title
     )
     link_btn = (
-        f'\n            <a class="chip" href="{url}" target="_blank" rel="noopener">Paper &nearr;</a>'
+        f'\n            <a class="chip" href="{url}" target="_blank" rel="noopener">HTML</a>'
         if url else ""
     )
 
     bib_raw = html.escape(_render_bibtex(entry), quote=False)
-    classes = "pub first" if first else "pub"
 
     return f"""\
-        <li class="{classes}">
+        <li class="pub">
           <div class="pub-meta">
             <span class="venue">{journal}</span>
-            <span class="pub-date">{date}</span>
           </div>
           <div class="pub-body">
             <h3 class="pub-title">{title_html}</h3>
             <p class="pub-authors">{authors_html}</p>
+            <p class="pub-venue">{venue_html}</p>
             <div class="pub-actions">{link_btn}
-              <button class="chip" data-toggle="bib" aria-expanded="false">BibTeX</button>
+              <button class="chip" data-toggle="bib" aria-expanded="false">Bib</button>
             </div>
             <div class="pub-bib"><div><pre>{bib_raw}</pre></div></div>
           </div>
@@ -273,32 +238,6 @@ def render_pub_html(entry):
 def render_list(entries):
     items = "\n\n".join(render_pub_html(e) for e in entries)
     return f'<ol class="bibliography">\n\n{items}\n\n      </ol>'
-
-
-def render_by_year(entries):
-    """Group entries into year sections (entries are already newest-first)."""
-    groups = []
-    for year, group in groupby(entries, key=lambda e: e.get("year", "")):
-        groups.append(
-            f'    <section class="year-group">\n'
-            f'      <h2>{year}</h2>\n'
-            f'      {render_list(list(group))}\n'
-            f'    </section>'
-        )
-    return "\n\n".join(groups)
-
-
-def render_summary(entries):
-    years = [int(e["year"]) for e in entries if e.get("year", "").isdigit()]
-    n_first = sum(
-        1 for e in entries
-        if re.sub(r'\s+', ' ', e.get("author", "")).strip().startswith(ME_BIBTEX)
-    )
-    span = f"{min(years)}&ndash;{max(years)}" if years else ""
-    return (
-        f'<p>{len(entries)} papers and abstracts, {span}. '
-        f'{n_first} as first author.</p>'
-    )
 
 
 def inject_html(html_path, marker, new_html):
@@ -381,10 +320,8 @@ def main():
         if new:
             print(f"  {len(new)} new paper(s) added — review publications.bib and re-run to finalise.")
 
-    # publications.html — all entries, grouped by year
-    pubs_page = base / "publications.html"
-    inject_html(pubs_page, "pubsummary", "      " + render_summary(entries))
-    inject_html(pubs_page, "pubs", render_by_year(entries))
+    # publications.html — all entries
+    inject_html(base / "publications.html", "pubs", "    " + render_list(entries))
 
     # index.html — featured papers specified by INDEX_PUB_KEYS
     featured = [e for k in INDEX_PUB_KEYS for e in entries if e.get("_key") == k]
