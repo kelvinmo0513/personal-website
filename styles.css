@@ -91,7 +91,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 56px;
+  height: 48px;
 }
 
 .brand {
@@ -117,7 +117,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
   content: "";
   position: absolute;
   left: 50%;
-  bottom: -7px;
+  bottom: -6px;
   width: 5px;
   height: 5px;
   border-radius: 50%;
@@ -129,8 +129,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
   border: 1px solid var(--rule);
   border-radius: 50%;
   background: none;
@@ -384,7 +384,7 @@ footer {
   flex-wrap: wrap;
   align-items: center;
   gap: 1rem;
-  padding: 1.4rem 1.5rem 2rem;
+  padding: 0.9rem 1.5rem 1.1rem;
   font-size: 0.72rem;
   color: var(--faint);
 }
