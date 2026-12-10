@@ -402,22 +402,8 @@ ol.bibliography { list-style: none; }
   border: 1px solid var(--rule);
 }
 
-/* ── Footer ── */
-footer {
-  margin-top: 5rem;
-  border-top: 1px solid var(--rule);
-}
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.6rem 1.5rem 0.75rem;
-  font-size: 0.72rem;
-  color: var(--faint);
-}
-.footer-inner svg { color: var(--faint); }
+/* ── Page end spacing (no footer) ── */
+main { padding-bottom: 5rem; }
 
 /* ── Mobile ── */
 @media (max-width: 680px) {
