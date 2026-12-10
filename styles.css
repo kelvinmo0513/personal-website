@@ -12,7 +12,6 @@
   --rule:        #e2e7ec;
   --container:   880px;
   --font:        'Geist', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --mono:        'Geist Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
   color-scheme: light;
 }
 
@@ -199,7 +198,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
   justify-content: space-between;
   align-items: center;
   padding: 0.42rem 0.1rem;
-  font-family: var(--mono);
   font-size: 0.8rem;
   color: var(--ink);
 }
@@ -255,7 +253,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoratio
 }
 .section-head a, .section-head span {
   white-space: nowrap;
-  font-family: var(--mono);
   font-size: 0.78rem;
   color: var(--muted);
 }
@@ -292,7 +289,6 @@ ol.bibliography { list-style: none; }
 }
 
 .venue {
-  font-family: var(--mono);
   font-size: 0.72rem;
   line-height: 1.4;
   padding: 0.18rem 0.5rem;
@@ -338,7 +334,6 @@ ol.bibliography { list-style: none; }
 }
 
 .chip {
-  font-family: var(--mono);
   font-size: 0.72rem;
   line-height: 1;
   padding: 0.38rem 0.65rem;
@@ -365,7 +360,6 @@ ol.bibliography { list-style: none; }
   background: var(--surface);
   border-left: 2px solid var(--accent);
   overflow-x: auto;
-  font-family: var(--mono);
   font-size: 0.74rem;
   line-height: 1.6;
   color: var(--ink);
@@ -383,7 +377,6 @@ footer {
   align-items: center;
   gap: 1rem;
   padding: 1.4rem 1.5rem 2rem;
-  font-family: var(--mono);
   font-size: 0.72rem;
   color: var(--faint);
 }
