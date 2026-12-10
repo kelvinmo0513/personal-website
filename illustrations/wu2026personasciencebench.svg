@@ -1,0 +1,22 @@
+<svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Diverse simulated researchers evaluating an AI scientist agent, with benchmark scores">
+  <circle cx="16" cy="11" r="5" fill="currentColor" fill-opacity="0.15"/>
+  <path d="M7 25 Q7 17 16 17 Q25 17 25 25 Z" fill="currentColor" fill-opacity="0.15"/>
+  <path d="M29 16 Q40 16 46 45" stroke-dasharray="1.5 2.5" stroke-opacity=".6"/>
+  <circle cx="16" cy="40" r="5" fill="currentColor" fill-opacity="0.45"/>
+  <path d="M7 54 Q7 46 16 46 Q25 46 25 54 Z" fill="currentColor" fill-opacity="0.45"/>
+  <path d="M29 45 Q40 45 46 45" stroke-dasharray="1.5 2.5" stroke-opacity=".6"/>
+  <circle cx="16" cy="69" r="5" fill="currentColor" fill-opacity="0.9"/>
+  <path d="M7 83 Q7 75 16 75 Q25 75 25 83 Z" fill="currentColor" fill-opacity="0.9"/>
+  <path d="M29 74 Q40 74 46 45" stroke-dasharray="1.5 2.5" stroke-opacity=".6"/>
+  <rect x="48" y="31" width="28" height="26" rx="7" fill="currentColor" fill-opacity="0.1"/>
+  <path d="M62 31 V24"/>
+  <circle cx="62" cy="22" r="2" fill="currentColor" stroke="none"/>
+  <circle cx="56.5" cy="43" r="2.3" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <circle cx="67.5" cy="43" r="2.3" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <path d="M57 50 H67" stroke-opacity=".6"/>
+  <path d="M80 44 L90 44 M86.9 45.7 L90 44 L86.9 42.3"/>
+  <rect x="95" y="30" width="18" height="4.5" rx="2.25" fill="currentColor" fill-opacity="0.9" stroke="none"/>
+  <rect x="95" y="38" width="12" height="4.5" rx="2.25" fill="currentColor" fill-opacity="0.45" stroke="none"/>
+  <rect x="95" y="46" width="21" height="4.5" rx="2.25" fill="currentColor" fill-opacity="0.9" stroke="none"/>
+  <rect x="95" y="54" width="8" height="4.5" rx="2.25" fill="currentColor" fill-opacity="0.25" stroke="none"/>
+</svg>
