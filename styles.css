@@ -403,7 +403,7 @@ ol.bibliography { list-style: none; }
 }
 
 /* ── Page end spacing (no footer) ── */
-main { padding-bottom: 8rem; }
+main { padding-bottom: 14rem; }
 
 /* ── Mobile ── */
 @media (max-width: 680px) {
