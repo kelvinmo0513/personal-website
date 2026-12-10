@@ -381,6 +381,31 @@ ol.bibliography { list-style: none; }
   color: var(--ink);
 }
 
+/* ── News ── */
+.news { list-style: none; }
+.news li {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 0.2rem 1.75rem;
+  align-items: baseline;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.news-date {
+  justify-self: start;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  padding: 0.18rem 0.5rem;
+  border-radius: 3px;
+  color: var(--muted);
+  border: 1px solid var(--rule);
+}
+.news li:first-child .news-date {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
 /* ── Footer ── */
 footer {
   margin-top: 5rem;
@@ -408,6 +433,7 @@ footer {
   .interest-chain li { width: 70px; height: 70px; margin-left: -10px; font-size: 0.74rem; }
   .interest-chain { padding-left: 10px; }
   .pub { grid-template-columns: 1fr; }
+  .news li { grid-template-columns: 1fr; }
   .pub-meta { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 0.6rem; }
   .pub-illus { order: 1; max-width: 96px; margin-top: 0; }
       .navbar-links { gap: 1.1rem; }
