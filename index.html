@@ -4,41 +4,46 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kelvin Mo</title>
+  <meta name="description" content="Kelvin Mo — PhD student at Harvard Medical School working on AI for aging and cancer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23004D80' stroke-width='2.4'%3E%3Ccircle cx='9' cy='16' r='7'/%3E%3Ccircle cx='16' cy='16' r='7'/%3E%3Ccircle cx='23' cy='16' r='7'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Overused+Grotesk:wght@300..700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/@fontsource/monaspace-neon@5.2.6/index.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 </head>
 <body>
 
   <nav class="navbar">
     <div class="container navbar-inner">
+      <a href="index.html" class="brand" aria-label="Kelvin Mo — home">
+        <svg width="30" height="16" viewBox="0 0 30 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="8" cy="8" r="7"/><circle cx="15" cy="8" r="7"/><circle cx="22" cy="8" r="7"/></svg>
+        Kelvin Mo
+      </a>
       <div class="navbar-links">
-        <a href="index.html" class="active">About</a>
+        <a href="index.html" class="active" aria-current="page">About</a>
         <a href="publications.html">Publications</a>
         <button id="theme-toggle" aria-label="Toggle dark mode">
-          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
-          <svg class="icon-sun"  xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"/></svg>
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"/></svg>
         </button>
       </div>
     </div>
   </nav>
 
-  <header class="header-section">
-    <div class="container">
-      <h1>Kelvin Mo</h1>
-    </div>
-  </header>
-
   <main class="container">
+
+    <header class="hero">
+      <span class="label">PhD Student &middot; Harvard Medical School</span>
+      <h1>Kelvin Mo</h1>
+      <p class="tagline">Building AI to understand how <em>aging</em> reshapes the immune system &mdash; and what that means for <em>cancer</em>.</p>
+    </header>
 
     <section class="profile">
       <div class="profile-text">
         <p>
-          I am a PhD student in the <a href="https://bbsphd.hms.harvard.edu/" target="_blank">Biological and Biomedical Sciences (BBS)</a> program at
-          Harvard Medical School, co-advised by <a href="https://sunlab.mit.edu/" target="_blank">Eric Sun</a> and <a href="https://gladyshevlab.bwh.harvard.edu/" target="_blank">Vadim Gladyshev</a>.
+          I am a PhD student in the <a href="https://bbsphd.hms.harvard.edu/" target="_blank" rel="noopener">Biological and Biomedical Sciences (BBS)</a> program at
+          Harvard Medical School, co-advised by <a href="https://sunlab.mit.edu/" target="_blank" rel="noopener">Eric Sun</a> and <a href="https://gladyshevlab.bwh.harvard.edu/" target="_blank" rel="noopener">Vadim Gladyshev</a>.
         </p>
         <p>
           My research interests are in AI for aging and cancer. I'm interested in developing AI-driven frameworks
@@ -46,95 +51,81 @@
           for actionable targets and aging-informed therapeutics.
         </p>
         <p>
-          Previously, I was a researcher at Stanford University co-advised by <a href="https://www.zinagoodlab.com/" target="_blank">Zinaida Good</a> and
-          <a href="https://med.stanford.edu/mackalllab/" target="_blank">Crystal Mackall</a>. I have worked as a research intern at Genentech and Novartis,
+          Previously, I was a researcher at Stanford University co-advised by <a href="https://www.zinagoodlab.com/" target="_blank" rel="noopener">Zinaida Good</a> and
+          <a href="https://med.stanford.edu/mackalllab/" target="_blank" rel="noopener">Crystal Mackall</a>. I have worked as a research intern at Genentech and Novartis,
           a data science intern at Intel, and an undergrad researcher at UC San Diego. I completed
           my bachelor's in molecular biology and data science at UC Berkeley in 2023.
         </p>
 
-        <div class="research-fig">
-          <svg viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg" aria-label="Research interests: Aging, Immune, AI/ML, Omics, Cancer">
-            <circle cx="50"  cy="50" r="44" fill="rgba(0,77,128,0.10)" stroke="#004D80" stroke-width="1" stroke-opacity="0.6"/>
-            <circle cx="125" cy="50" r="44" fill="rgba(0,77,128,0.10)" stroke="#004D80" stroke-width="1" stroke-opacity="0.6"/>
-            <circle cx="200" cy="50" r="44" fill="rgba(0,77,128,0.10)" stroke="#004D80" stroke-width="1" stroke-opacity="0.6"/>
-            <circle cx="275" cy="50" r="44" fill="rgba(0,77,128,0.10)" stroke="#004D80" stroke-width="1" stroke-opacity="0.6"/>
-            <circle cx="350" cy="50" r="44" fill="rgba(0,77,128,0.10)" stroke="#004D80" stroke-width="1" stroke-opacity="0.6"/>
-            <text x="50"  y="54" text-anchor="middle" font-size="14" fill="#004D80" font-weight="500" font-family="Helvetica,Arial,sans-serif">Aging</text>
-            <text x="125" y="54" text-anchor="middle" font-size="14" fill="#004D80" font-weight="500" font-family="Helvetica,Arial,sans-serif">Immune</text>
-            <text x="200" y="54" text-anchor="middle" font-size="14" fill="#004D80" font-weight="500" font-family="Helvetica,Arial,sans-serif">AI/ML</text>
-            <text x="275" y="54" text-anchor="middle" font-size="14" fill="#004D80" font-weight="500" font-family="Helvetica,Arial,sans-serif">Omics</text>
-            <text x="350" y="54" text-anchor="middle" font-size="14" fill="#004D80" font-weight="500" font-family="Helvetica,Arial,sans-serif">Cancer</text>
-          </svg>
+        <div class="interests">
+          <span class="label">Research interests</span>
+          <ul class="interest-chain" aria-label="Research interests">
+            <li>Aging</li>
+            <li>Immune</li>
+            <li>AI/ML</li>
+            <li>Omics</li>
+            <li>Cancer</li>
+          </ul>
         </div>
+      </div>
 
-      </div>
-      <div class="profile-img">
-        <img src="AI-headshot.png" alt="Kelvin Mo">
-        <div class="social-links">
-          <a href="mailto:kelvinmo@g.harvard.edu">email</a>
-          <a href="https://scholar.google.com/citations?user=zlZ0Kp0AAAAJ&hl=en&authuser=2" target="_blank">scholar</a>
-          <a href="https://github.com/kelvinmo0513" target="_blank">github</a>
-          <a href="https://x.com/Kelvin_Mo25" target="_blank">twitter</a>
-          <a href="https://www.linkedin.com/in/kelvin-mo" target="_blank">linkedin</a>
+      <aside class="profile-side">
+        <div class="portrait">
+          <img src="AI-headshot.png" alt="Portrait of Kelvin Mo" width="210" height="210">
         </div>
-      </div>
+        <ul class="links">
+          <li><a href="mailto:kelvinmo@g.harvard.edu">email <span>&nearr;</span></a></li>
+          <li><a href="https://scholar.google.com/citations?user=zlZ0Kp0AAAAJ&amp;hl=en&amp;authuser=2" target="_blank" rel="noopener">scholar <span>&nearr;</span></a></li>
+          <li><a href="https://github.com/kelvinmo0513" target="_blank" rel="noopener">github <span>&nearr;</span></a></li>
+          <li><a href="https://x.com/Kelvin_Mo25" target="_blank" rel="noopener">twitter <span>&nearr;</span></a></li>
+          <li><a href="https://www.linkedin.com/in/kelvin-mo" target="_blank" rel="noopener">linkedin <span>&nearr;</span></a></li>
+        </ul>
+      </aside>
     </section>
 
-    <h2 class="section-heading">Selected Publications</h2>
+    <div class="section-head">
+      <h2>Selected Publications</h2>
+      <a href="publications.html">All publications &rarr;</a>
+    </div>
 
-    <div class="publications">
-      <ol class="bibliography">
+    <!-- pubs:start -->
+    <ol class="bibliography">
 
-        <li>
-          <div class="pub-entry">
-            <div class="pub-body">
-              <div class="pub-abbr">Blood</div>
-              <div class="pub-title">CCL8/CCL13-Producing Tumor-Associated Macrophages Linked to Poor Outcomes After CAR T Cell Therapy for LBCL</div>
-              <div class="pub-authors"><span class="me">Kelvin C. Mo</span>, Christine Y. Yeh, Mark P. Hamilton, Jay Spiegel, Moksha Desai, Zachary Ehlinger, Warren D. Reynolds, Eric Yang, Michael G. Ozawa, Yiyun Chen, Snehit Prabhu, Matthew J. Frank, Lori Muffly, Gursharan K. Claire, Sushma Bharadwaj, Saurabh Dahiya, Katherine A. Kong, Elena Sotillo, Bita Sahaf, Sylvia Plevritis, David B. Miklos, Crystal L. Mackall, Zinaida Good</div>
-              <div class="pub-venue"><em>Blood</em>, Nov 2024</div>
-              <div class="pub-links">
-                <a class="btn" href="https://www.sciencedirect.com/science/article/pii/S000649712403115X" target="_blank">HTML</a>
-                <a class="btn" onclick="toggle('bib-mo2024ccl8')">Bib</a>
-              </div>
-              <div class="pub-bib" id="bib-mo2024ccl8">
-                <pre>@article{mo2024ccl8,
+        <li class="pub first">
+          <div class="pub-meta">
+            <span class="venue">Blood</span>
+            <span class="pub-date">Nov 2024</span>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S000649712403115X" target="_blank" rel="noopener">CCL8/CCL13-Producing Tumor-Associated Macrophages Linked to Poor Outcomes After CAR T Cell Therapy for LBCL</a></h3>
+            <p class="pub-authors"><span class="short"><span class="me">Kelvin C. Mo</span>, Christine Y. Yeh, Mark P. Hamilton, &hellip;, Zinaida Good</span><span class="full"><span class="me">Kelvin C. Mo</span>, Christine Y. Yeh, Mark P. Hamilton, Jay Spiegel, Moksha Desai, Zachary Ehlinger, Warren D. Reynolds, Eric Yang, Michael G. Ozawa, Yiyun Chen, Snehit Prabhu, Matthew J. Frank, Lori Muffly, Gursharan K. Claire, Sushma Bharadwaj, Saurabh Dahiya, Katherine A. Kong, Elena Sotillo, Bita Sahaf, Sylvia Plevritis, David B. Miklos, Crystal L. Mackall, Zinaida Good</span> <button class="chip" data-toggle="authors" data-label="+19 authors" aria-expanded="false">+19 authors</button></p>
+            <div class="pub-actions">
+            <a class="chip" href="https://www.sciencedirect.com/science/article/pii/S000649712403115X" target="_blank" rel="noopener">Paper &nearr;</a>
+              <button class="chip" data-toggle="bib" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="pub-bib"><div><pre>@article{mo2024ccl8,
   title   = {{CCL8/CCL13}-Producing Tumor-Associated Macrophages Linked to Poor Outcomes After {CAR} {T} Cell Therapy for {LBCL}},
   author  = {Mo, Kelvin C and Yeh, Christine Y and Hamilton, Mark P and Spiegel, Jay and Desai, Moksha and Ehlinger, Zachary and Reynolds, Warren D and Yang, Eric and Ozawa, Michael G and Chen, Yiyun and Prabhu, Snehit and Frank, Matthew J and Muffly, Lori and Claire, Gursharan K and Bharadwaj, Sushma and Dahiya, Saurabh and Kong, Katherine A and Sotillo, Elena and Sahaf, Bita and Plevritis, Sylvia and Miklos, David B and Mackall, Crystal L and Good, Zinaida},
   journal = {Blood},
   month   = {11},
   year    = {2024}
-}</pre>
-              </div>
-            </div>
+}</pre></div></div>
           </div>
         </li>
 
       </ol>
-    </div>
+    <!-- pubs:end -->
 
   </main>
 
   <footer>
-    <div class="container">
-      &copy; 2026 Kelvin Mo &nbsp;&middot;&nbsp; Last updated May 2026
+    <div class="container footer-inner">
+      <span>&copy; 2026 Kelvin Mo</span>
+      <svg width="30" height="16" viewBox="0 0 30 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="7"/><circle cx="15" cy="8" r="7"/><circle cx="22" cy="8" r="7"/></svg>
+      <span>Updated Dec 2026</span>
     </div>
   </footer>
 
-  <script>
-    function toggle(id) {
-      document.getElementById(id).classList.toggle('open');
-    }
-    (function () {
-      var saved = localStorage.getItem('theme');
-      if (saved) document.documentElement.setAttribute('data-theme', saved);
-      document.getElementById('theme-toggle').addEventListener('click', function () {
-        var current = document.documentElement.getAttribute('data-theme');
-        var next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('theme', next);
-      });
-    })();
-  </script>
-
+  <script src="site.js"></script>
 </body>
 </html>
