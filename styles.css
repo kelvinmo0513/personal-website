@@ -400,11 +400,6 @@ ol.bibliography { list-style: none; }
   color: var(--muted);
   border: 1px solid var(--rule);
 }
-.news li:first-child .news-date {
-  color: var(--accent);
-  background: var(--accent-soft);
-  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
-}
 
 /* ── Footer ── */
 footer {
